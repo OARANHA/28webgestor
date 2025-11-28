@@ -523,7 +523,7 @@ const HomePage: React.FC = () => {
               </div>
               <div className="mt-8">
                 <Link to="/projetos">
-                  <Button size="lg" className="text-lg px-8 py-6 bg-orange hover:bg-orange/90 text-orange-foreground glow-effect-orange">
+                  <Button size="lg" className="text-lg px-8 py-6 glow-effect-orange">
                     Conheça Nossos Projetos
                   </Button>
                 </Link>
@@ -554,7 +554,7 @@ const HomePage: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/projetos">
-              <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 bg-orange hover:bg-orange/90 text-orange-foreground glow-effect-orange">
+              <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 glow-effect-orange">
                 Ver Nossos Projetos
               </Button>
             </Link>

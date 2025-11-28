@@ -177,11 +177,11 @@ const ProjectsPage: React.FC = () => {
             <CardContent className="relative z-10">
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="tel:51990104506">
-                  <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 glow-effect">
+                  <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 glow-effect-orange">
                     Ligar Agora
                   </Button>
                 </a>
-                <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-primary/30 hover:bg-primary/10">
+                <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-orange/30 hover:bg-orange/10 text-orange">
                   51 990104506
                 </Button>
               </div>
