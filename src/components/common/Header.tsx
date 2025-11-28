@@ -14,7 +14,12 @@ const Header: React.FC = () => {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16">
           <div className="flex items-center">
-            <Link to="/" className="flex items-center space-x-2">
+            <Link to="/" className="flex items-center space-x-3">
+              <img 
+                src="/logo.png" 
+                alt="28WebGestor Logo" 
+                className="h-10 w-auto"
+              />
               <span className="text-2xl font-bold gradient-text">28WebGestor</span>
             </Link>
           </div>

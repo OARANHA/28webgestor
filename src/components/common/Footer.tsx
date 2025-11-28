@@ -10,7 +10,12 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 xl:grid-cols-4 gap-8">
           <div className="xl:col-span-2">
-            <Link to="/" className="inline-block mb-4">
+            <Link to="/" className="inline-flex items-center space-x-3 mb-4">
+              <img 
+                src="/logo.png" 
+                alt="28WebGestor Logo" 
+                className="h-10 w-auto"
+              />
               <span className="text-2xl font-bold gradient-text">28WebGestor</span>
             </Link>
             <p className="text-muted-foreground max-w-md">
