@@ -1,11 +1,68 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Code, Bot, Cloud, Radio, CheckCircle2, Zap, Target, Rocket, Shield, Users, TrendingUp, Smartphone, Globe, Lock, BarChart3, Headphones } from "lucide-react";
+import { Code, Bot, Cloud, Radio, CheckCircle2, Zap, Target, Rocket, Shield, Users, TrendingUp, Smartphone, Globe, Lock, BarChart3, Headphones, DollarSign, Package, ShoppingCart, FileText, Briefcase, Calendar, CreditCard, Warehouse, PieChart, Settings } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import HeroSection from "@/components/HeroSection";
 
 const HomePage: React.FC = () => {
+  const managementModules = [
+    {
+      icon: DollarSign,
+      title: "Gestão Financeira",
+      description: "Controle completo de contas a pagar e receber, fluxo de caixa, conciliação bancária e relatórios financeiros detalhados.",
+      features: ["Contas a Pagar/Receber", "Fluxo de Caixa", "Conciliação Bancária", "DRE e Balanço"]
+    },
+    {
+      icon: Package,
+      title: "Controle de Estoque",
+      description: "Gestão inteligente de inventário com controle de entrada e saída, alertas de estoque mínimo e rastreabilidade completa.",
+      features: ["Entrada e Saída", "Inventário", "Código de Barras", "Lote e Validade"]
+    },
+    {
+      icon: ShoppingCart,
+      title: "Gestão de Vendas",
+      description: "Sistema completo de vendas com PDV, emissão de notas fiscais, controle de comissões e análise de performance.",
+      features: ["PDV Integrado", "Nota Fiscal", "Comissões", "Metas de Vendas"]
+    },
+    {
+      icon: FileText,
+      title: "Gestão de Compras",
+      description: "Otimize suas compras com cotações, pedidos, controle de fornecedores e análise de custos.",
+      features: ["Cotações", "Pedidos", "Fornecedores", "Análise de Custos"]
+    },
+    {
+      icon: Briefcase,
+      title: "CRM e Relacionamento",
+      description: "Gerencie seus clientes, oportunidades de negócio, histórico de interações e funil de vendas.",
+      features: ["Cadastro de Clientes", "Funil de Vendas", "Histórico", "Follow-up"]
+    },
+    {
+      icon: Calendar,
+      title: "Gestão de Serviços",
+      description: "Controle de ordens de serviço, agendamentos, equipes técnicas e acompanhamento de projetos.",
+      features: ["Ordem de Serviço", "Agendamento", "Equipes", "Projetos"]
+    },
+    {
+      icon: CreditCard,
+      title: "Gestão Fiscal",
+      description: "Emissão de documentos fiscais, apuração de impostos, SPED e conformidade com legislação.",
+      features: ["NF-e / NFC-e", "Impostos", "SPED Fiscal", "Conformidade"]
+    },
+    {
+      icon: Warehouse,
+      title: "Gestão de Produção",
+      description: "Planejamento e controle de produção, ordens de fabricação, consumo de materiais e custos.",
+      features: ["Ordem de Produção", "Consumo", "Custos", "Planejamento"]
+    },
+    {
+      icon: PieChart,
+      title: "Business Intelligence",
+      description: "Dashboards interativos, relatórios gerenciais, indicadores de performance e análise de dados.",
+      features: ["Dashboards", "KPIs", "Relatórios", "Análise de Dados"]
+    }
+  ];
+
   const services = [
     {
       icon: Code,
@@ -121,6 +178,104 @@ const HomePage: React.FC = () => {
   return (
     <div className="min-h-screen">
       <HeroSection />
+
+      <section className="py-16 xl:py-24 bg-card/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl xl:text-5xl font-bold mb-6">
+              Sistema de <span className="gradient-text">Gestão Empresarial</span> Completo
+            </h2>
+            <p className="text-muted-foreground text-xl max-w-3xl mx-auto leading-relaxed">
+              Desenvolvemos sistemas de gestão personalizados que integram todos os processos do seu negócio. 
+              Controle financeiro, estoque, vendas, compras e muito mais em uma única plataforma.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 mb-12">
+            {managementModules.map((module, index) => (
+              <Card 
+                key={index} 
+                className="border-border hover:shadow-hover transition-all duration-300 hover:scale-105 group"
+              >
+                <CardHeader>
+                  <div className="flex items-start space-x-4 mb-4">
+                    <div className="p-3 bg-primary/10 rounded-xl flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                      <module.icon className="h-6 w-6 text-primary" />
+                    </div>
+                    <div className="flex-1">
+                      <CardTitle className="text-xl mb-2">{module.title}</CardTitle>
+                      <CardDescription className="text-sm leading-relaxed">
+                        {module.description}
+                      </CardDescription>
+                    </div>
+                  </div>
+                </CardHeader>
+                <CardContent>
+                  <div className="space-y-2">
+                    {module.features.map((feature, featureIndex) => (
+                      <div key={featureIndex} className="flex items-center space-x-2">
+                        <CheckCircle2 className="h-4 w-4 text-primary flex-shrink-0" />
+                        <span className="text-sm text-muted-foreground">{feature}</span>
+                      </div>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="bg-gradient-to-br from-primary/5 via-card to-secondary/5 rounded-2xl p-8 xl:p-12 border border-border">
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 items-center">
+              <div>
+                <h3 className="text-3xl font-bold mb-4">
+                  Sistema <span className="gradient-text">100% Personalizável</span>
+                </h3>
+                <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
+                  Cada negócio tem suas particularidades. Por isso, desenvolvemos sistemas de gestão 
+                  totalmente adaptados à sua realidade, com os módulos e funcionalidades que você realmente precisa.
+                </p>
+                <div className="space-y-3">
+                  <div className="flex items-start space-x-3">
+                    <Settings className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <h4 className="font-semibold mb-1">Módulos Sob Medida</h4>
+                      <p className="text-sm text-muted-foreground">
+                        Escolha apenas os módulos necessários para o seu negócio
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <Globe className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <h4 className="font-semibold mb-1">Acesso em Nuvem</h4>
+                      <p className="text-sm text-muted-foreground">
+                        Gerencie seu negócio de qualquer lugar, a qualquer momento
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <Users className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <h4 className="font-semibold mb-1">Multi-usuário e Multi-empresa</h4>
+                      <p className="text-sm text-muted-foreground">
+                        Controle de permissões e gestão de múltiplas empresas
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" 
+                  alt="Dashboard de Gestão"
+                  className="rounded-xl w-full h-auto"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent rounded-xl" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="py-16 xl:py-24" id="servicos">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
