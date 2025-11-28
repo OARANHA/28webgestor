@@ -25,7 +25,7 @@ const routes: RouteConfig[] = [
     visible: true
   },
   {
-    name: 'Blog',
+    name: 'Insights',
     path: '/blog',
     element: <BlogPage />,
     visible: true

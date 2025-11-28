@@ -36,7 +36,7 @@ const Footer: React.FC = () => {
                 Projetos
               </Link>
               <Link to="/blog" className="block text-muted-foreground hover:text-primary transition-colors">
-                Blog
+                Insights
               </Link>
               <Link to="/calculadora-roi" className="block text-muted-foreground hover:text-primary transition-colors">
                 Calculadora ROI

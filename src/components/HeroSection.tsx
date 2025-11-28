@@ -14,7 +14,7 @@ const HeroSection: React.FC = () => {
   const rightMenu = [
     { icon: FileText, label: "Projetos", href: "/projetos" },
     { icon: Calculator, label: "ROI", href: "/calculadora-roi" },
-    { icon: FileText, label: "Blog", href: "/blog" },
+    { icon: FileText, label: "Insights", href: "/blog" },
     { icon: Phone, label: "Contato", href: "tel:51990104506" }
   ];
 

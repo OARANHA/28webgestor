@@ -11,7 +11,7 @@ const BlogPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-4xl xl:text-5xl font-bold mb-4">
-            <span className="gradient-text">Blog</span> & Artigos
+            <span className="gradient-text">Insights</span> & Artigos
           </h1>
           <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
             Insights sobre desenvolvimento web, inteligência artificial e as últimas tendências em tecnologia
@@ -40,7 +40,7 @@ const BlogPage: React.FC = () => {
                   <Calendar className="h-4 w-4" />
                   <span>Em breve</span>
                 </div>
-                <CardTitle className="text-2xl">Área de Blog em Desenvolvimento</CardTitle>
+                <CardTitle className="text-2xl">Área de Insights em Desenvolvimento</CardTitle>
                 <CardDescription className="text-base">
                   Estamos preparando conteúdo exclusivo sobre desenvolvimento web, 
                   integração de IA e as melhores práticas do mercado.
