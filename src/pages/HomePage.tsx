@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Code, Bot, Cloud, Radio, CheckCircle2, Zap, Target, Rocket } from "lucide-react";
+import { Code, Bot, Cloud, Radio, CheckCircle2, Zap, Target, Rocket, Shield, Users, TrendingUp, Smartphone, Globe, Lock, BarChart3, Headphones } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import HeroSection from "@/components/HeroSection";
@@ -48,6 +48,66 @@ const HomePage: React.FC = () => {
       icon: Rocket,
       title: "Tecnologia de Ponta",
       description: "Stack moderno e escalável"
+    }
+  ];
+
+  const features = [
+    {
+      icon: Shield,
+      title: "Segurança Avançada",
+      description: "Proteção de dados com criptografia e autenticação robusta"
+    },
+    {
+      icon: Smartphone,
+      title: "Design Responsivo",
+      description: "Interfaces adaptáveis para todos os dispositivos"
+    },
+    {
+      icon: Globe,
+      title: "Acesso em Nuvem",
+      description: "Disponibilidade 24/7 de qualquer lugar do mundo"
+    },
+    {
+      icon: Lock,
+      title: "Conformidade LGPD",
+      description: "Soluções em conformidade com legislação de dados"
+    },
+    {
+      icon: BarChart3,
+      title: "Analytics Integrado",
+      description: "Dashboards e relatórios em tempo real"
+    },
+    {
+      icon: Headphones,
+      title: "Suporte Dedicado",
+      description: "Equipe especializada para atender suas necessidades"
+    }
+  ];
+
+  const advantages = [
+    {
+      title: "Aumente sua Produtividade",
+      description: "Automatize processos repetitivos e foque no que realmente importa para o crescimento do seu negócio.",
+      stats: "até 70%",
+      label: "mais eficiência"
+    },
+    {
+      title: "Reduza Custos Operacionais",
+      description: "Elimine desperdícios e otimize recursos com soluções inteligentes e integradas.",
+      stats: "até 50%",
+      label: "economia"
+    },
+    {
+      title: "Escale seu Negócio",
+      description: "Infraestrutura preparada para crescer junto com sua empresa, sem limitações.",
+      stats: "100%",
+      label: "escalável"
+    },
+    {
+      title: "Tome Decisões Inteligentes",
+      description: "Dados em tempo real e relatórios detalhados para decisões estratégicas assertivas.",
+      stats: "24/7",
+      label: "monitoramento"
     }
   ];
 
@@ -114,6 +174,58 @@ const HomePage: React.FC = () => {
                   <CardDescription className="text-base leading-relaxed">
                     {service.description}
                   </CardDescription>
+                </CardHeader>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 xl:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl xl:text-5xl font-bold mb-6">
+              Por que Escolher a <span className="gradient-text">28WebGestor</span>?
+            </h2>
+            <p className="text-muted-foreground text-xl max-w-3xl mx-auto">
+              Transforme seu negócio com soluções tecnológicas que geram resultados reais
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 mb-16">
+            {advantages.map((advantage, index) => (
+              <Card key={index} className="border-border hover:shadow-hover transition-all duration-300 group">
+                <CardHeader>
+                  <div className="flex items-start justify-between mb-4">
+                    <CardTitle className="text-2xl flex-1">{advantage.title}</CardTitle>
+                    <div className="text-right">
+                      <div className="text-3xl font-bold gradient-text">{advantage.stats}</div>
+                      <div className="text-sm text-muted-foreground">{advantage.label}</div>
+                    </div>
+                  </div>
+                  <CardDescription className="text-base leading-relaxed">
+                    {advantage.description}
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+            {features.map((feature, index) => (
+              <Card key={index} className="border-border hover:shadow-hover transition-all duration-300 hover:scale-105">
+                <CardHeader>
+                  <div className="flex items-start space-x-4">
+                    <div className="p-3 bg-primary/10 rounded-xl flex-shrink-0">
+                      <feature.icon className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <CardTitle className="text-lg mb-2">{feature.title}</CardTitle>
+                      <CardDescription className="text-sm">
+                        {feature.description}
+                      </CardDescription>
+                    </div>
+                  </div>
                 </CardHeader>
               </Card>
             ))}
@@ -203,6 +315,68 @@ const HomePage: React.FC = () => {
                 </div>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 xl:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 xl:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-4xl xl:text-5xl font-bold mb-6">
+                Soluções <span className="gradient-text">Personalizadas</span> para seu Negócio
+              </h2>
+              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
+                Na 28WebGestor, entendemos que cada negócio é único. Por isso, desenvolvemos 
+                soluções sob medida que se adaptam perfeitamente às suas necessidades específicas.
+              </p>
+              <div className="space-y-4">
+                <div className="flex items-start space-x-3">
+                  <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-lg mb-1">Análise Detalhada</h3>
+                    <p className="text-muted-foreground">
+                      Estudamos profundamente seu negócio para criar a solução ideal
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3">
+                  <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-lg mb-1">Desenvolvimento Iterativo</h3>
+                    <p className="text-muted-foreground">
+                      Entregas incrementais com feedback constante durante todo o processo
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3">
+                  <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="font-semibold text-lg mb-1">Suporte Contínuo</h3>
+                    <p className="text-muted-foreground">
+                      Acompanhamento e manutenção para garantir o sucesso do seu projeto
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="mt-8">
+                <Link to="/projetos">
+                  <Button size="lg" className="text-lg px-8 py-6 glow-effect">
+                    Conheça Nossos Projetos
+                  </Button>
+                </Link>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="relative rounded-2xl overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" 
+                  alt="Equipe trabalhando"
+                  className="w-full h-auto rounded-2xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
