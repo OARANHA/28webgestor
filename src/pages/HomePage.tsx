@@ -192,36 +192,43 @@ const HomePage: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 mb-12">
-            {managementModules.map((module, index) => (
-              <Card 
-                key={index} 
-                className="border-border hover:shadow-hover transition-all duration-300 hover:scale-105 group"
-              >
-                <CardHeader>
-                  <div className="flex items-start space-x-4 mb-4">
-                    <div className="p-3 bg-primary/10 rounded-xl flex-shrink-0 group-hover:bg-primary/20 transition-colors">
-                      <module.icon className="h-6 w-6 text-primary" />
-                    </div>
-                    <div className="flex-1">
-                      <CardTitle className="text-xl mb-2">{module.title}</CardTitle>
-                      <CardDescription className="text-sm leading-relaxed">
-                        {module.description}
-                      </CardDescription>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-2">
-                    {module.features.map((feature, featureIndex) => (
-                      <div key={featureIndex} className="flex items-center space-x-2">
-                        <CheckCircle2 className="h-4 w-4 text-primary flex-shrink-0" />
-                        <span className="text-sm text-muted-foreground">{feature}</span>
+            {managementModules.map((module, index) => {
+              const isOrangeAccent = index % 3 === 1;
+              return (
+                <Card 
+                  key={index} 
+                  className="border-border hover:shadow-hover transition-all duration-300 hover:scale-105 group"
+                >
+                  <CardHeader>
+                    <div className="flex items-start space-x-4 mb-4">
+                      <div className={`p-3 rounded-xl flex-shrink-0 transition-colors ${
+                        isOrangeAccent 
+                          ? 'bg-orange/10 group-hover:bg-orange/20' 
+                          : 'bg-primary/10 group-hover:bg-primary/20'
+                      }`}>
+                        <module.icon className={`h-6 w-6 ${isOrangeAccent ? 'text-orange' : 'text-primary'}`} />
                       </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+                      <div className="flex-1">
+                        <CardTitle className="text-xl mb-2">{module.title}</CardTitle>
+                        <CardDescription className="text-sm leading-relaxed">
+                          {module.description}
+                        </CardDescription>
+                      </div>
+                    </div>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="space-y-2">
+                      {module.features.map((feature, featureIndex) => (
+                        <div key={featureIndex} className="flex items-center space-x-2">
+                          <CheckCircle2 className={`h-4 w-4 flex-shrink-0 ${isOrangeAccent ? 'text-orange' : 'text-primary'}`} />
+                          <span className="text-sm text-muted-foreground">{feature}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
 
           <div className="bg-gradient-to-br from-primary/5 via-card to-secondary/5 rounded-2xl p-8 xl:p-12 border border-border">
@@ -516,7 +523,7 @@ const HomePage: React.FC = () => {
               </div>
               <div className="mt-8">
                 <Link to="/projetos">
-                  <Button size="lg" className="text-lg px-8 py-6 glow-effect">
+                  <Button size="lg" className="text-lg px-8 py-6 bg-orange hover:bg-orange/90 text-orange-foreground glow-effect-orange">
                     Conheça Nossos Projetos
                   </Button>
                 </Link>
@@ -537,7 +544,7 @@ const HomePage: React.FC = () => {
       </section>
 
       <section className="py-20 xl:py-32 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10" />
+        <div className="absolute inset-0 bg-gradient-to-br from-orange/10 via-transparent to-primary/10" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h2 className="text-4xl xl:text-5xl font-bold mb-8">
             Pronto para Transformar seu <span className="gradient-text">Negócio</span>?
@@ -547,12 +554,12 @@ const HomePage: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/projetos">
-              <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 glow-effect">
+              <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 bg-orange hover:bg-orange/90 text-orange-foreground glow-effect-orange">
                 Ver Nossos Projetos
               </Button>
             </Link>
             <a href="tel:51990104506">
-              <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-primary/30 hover:bg-primary/10">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-orange/30 hover:bg-orange/10 text-orange">
                 Ligar Agora
               </Button>
             </a>

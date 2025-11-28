@@ -52,6 +52,11 @@ export default {
                     DEFAULT: 'hsl(var(--accent))',
                     foreground: 'hsl(var(--accent-foreground))'
                 },
+                orange: {
+                    DEFAULT: 'hsl(var(--orange))',
+                    foreground: 'hsl(var(--orange-foreground))',
+                    glow: 'hsl(var(--orange-glow))'
+                },
                 popover: {
                     DEFAULT: 'hsl(var(--popover))',
                     foreground: 'hsl(var(--popover-foreground))'
@@ -88,12 +93,15 @@ export default {
             },
             backgroundImage: {
                 'gradient-primary': 'var(--gradient-primary)',
+                'gradient-secondary': 'var(--gradient-secondary)',
+                'gradient-accent': 'var(--gradient-accent)',
                 'gradient-card': 'var(--gradient-card)',
                 'gradient-background': 'var(--gradient-background)'
             },
             boxShadow: {
                 card: 'var(--shadow-card)',
-                hover: 'var(--shadow-hover)'
+                hover: 'var(--shadow-hover)',
+                orange: 'var(--shadow-orange)'
             },
             keyframes: {
                 'accordion-down': {
