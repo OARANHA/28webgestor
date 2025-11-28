@@ -46,17 +46,18 @@ const ROICalculatorPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen py-16 xl:py-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center space-x-2 bg-card border border-border rounded-full px-4 py-2 mb-6">
-            <Calculator className="h-4 w-4 text-primary" />
-            <span className="text-sm text-muted-foreground">Ferramenta Interativa</span>
+    <div className="min-h-screen py-16 xl:py-24 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80')] bg-cover bg-center opacity-5" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center space-x-2 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-full px-6 py-3 mb-8">
+            <Calculator className="h-5 w-5 text-primary" />
+            <span className="text-sm font-medium text-foreground">Ferramenta Interativa</span>
           </div>
-          <h1 className="text-4xl xl:text-5xl font-bold mb-4">
+          <h1 className="text-5xl xl:text-6xl font-bold mb-6">
             Calculadora de <span className="gradient-text">ROI</span>
           </h1>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+          <p className="text-muted-foreground text-xl max-w-3xl mx-auto leading-relaxed">
             Calcule o retorno sobre investimento do seu projeto e descubra quanto tempo 
             levará para recuperar o investimento inicial
           </p>
@@ -64,13 +65,13 @@ const ROICalculatorPage: React.FC = () => {
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
           <div className="space-y-6">
-            <Card className="border-border">
+            <Card className="border-border hover:shadow-hover transition-all duration-300">
               <CardHeader>
-                <CardTitle className="flex items-center space-x-2">
-                  <DollarSign className="h-5 w-5 text-primary" />
+                <CardTitle className="flex items-center space-x-2 text-2xl">
+                  <DollarSign className="h-6 w-6 text-primary" />
                   <span>Parâmetros do Projeto</span>
                 </CardTitle>
-                <CardDescription>
+                <CardDescription className="text-base">
                   Insira os valores estimados para o seu projeto
                 </CardDescription>
               </CardHeader>
@@ -154,64 +155,64 @@ const ROICalculatorPage: React.FC = () => {
           </div>
 
           <div className="space-y-6">
-            <Card className="border-border bg-gradient-to-br from-primary/5 to-secondary/5">
+            <Card className="border-border bg-gradient-to-br from-primary/5 via-card to-secondary/5 hover:shadow-hover transition-all duration-300">
               <CardHeader>
-                <CardTitle className="flex items-center space-x-2">
-                  <TrendingUp className="h-5 w-5 text-primary" />
+                <CardTitle className="flex items-center space-x-2 text-2xl">
+                  <TrendingUp className="h-6 w-6 text-primary" />
                   <span>Resultados da Análise</span>
                 </CardTitle>
-                <CardDescription>
+                <CardDescription className="text-base">
                   Projeção financeira baseada nos parâmetros informados
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="grid grid-cols-1 gap-4">
-                  <div className="p-4 bg-card rounded-lg border border-border">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-sm text-muted-foreground">ROI Total</span>
-                      <TrendingUp className="h-4 w-4 text-accent" />
+                  <div className="p-6 bg-card rounded-xl border border-border hover:border-accent/50 transition-colors">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-sm font-medium text-muted-foreground">ROI Total</span>
+                      <TrendingUp className="h-5 w-5 text-accent" />
                     </div>
-                    <p className="text-3xl font-bold text-accent">
+                    <p className="text-4xl font-bold text-accent">
                       {resultados.roi}%
                     </p>
                   </div>
 
-                  <div className="p-4 bg-card rounded-lg border border-border">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-sm text-muted-foreground">Lucro Líquido</span>
-                      <DollarSign className="h-4 w-4 text-primary" />
+                  <div className="p-6 bg-card rounded-xl border border-border hover:border-primary/50 transition-colors">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-sm font-medium text-muted-foreground">Lucro Líquido</span>
+                      <DollarSign className="h-5 w-5 text-primary" />
                     </div>
-                    <p className="text-2xl font-bold text-primary">
+                    <p className="text-3xl font-bold text-primary">
                       {formatCurrency(Number(resultados.lucroLiquido))}
                     </p>
                   </div>
 
-                  <div className="p-4 bg-card rounded-lg border border-border">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-sm text-muted-foreground">Tempo de Payback</span>
-                      <Clock className="h-4 w-4 text-secondary" />
+                  <div className="p-6 bg-card rounded-xl border border-border hover:border-secondary/50 transition-colors">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-sm font-medium text-muted-foreground">Tempo de Payback</span>
+                      <Clock className="h-5 w-5 text-secondary" />
                     </div>
-                    <p className="text-2xl font-bold text-secondary">
+                    <p className="text-3xl font-bold text-secondary">
                       {resultados.paybackMeses} meses
                     </p>
                   </div>
 
-                  <div className="p-4 bg-card rounded-lg border border-border">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-sm text-muted-foreground">Receita Total</span>
-                      <TrendingUp className="h-4 w-4 text-foreground" />
+                  <div className="p-6 bg-card rounded-xl border border-border hover:border-foreground/20 transition-colors">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-sm font-medium text-muted-foreground">Receita Total</span>
+                      <TrendingUp className="h-5 w-5 text-foreground" />
                     </div>
-                    <p className="text-xl font-bold">
+                    <p className="text-2xl font-bold">
                       {formatCurrency(Number(resultados.receitaTotal))}
                     </p>
                   </div>
 
-                  <div className="p-4 bg-card rounded-lg border border-border">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-sm text-muted-foreground">Custo Total</span>
-                      <DollarSign className="h-4 w-4 text-foreground" />
+                  <div className="p-6 bg-card rounded-xl border border-border hover:border-foreground/20 transition-colors">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-sm font-medium text-muted-foreground">Custo Total</span>
+                      <DollarSign className="h-5 w-5 text-foreground" />
                     </div>
-                    <p className="text-xl font-bold">
+                    <p className="text-2xl font-bold">
                       {formatCurrency(Number(resultados.custoTotal))}
                     </p>
                   </div>
@@ -219,9 +220,9 @@ const ROICalculatorPage: React.FC = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-border">
+            <Card className="border-border hover:shadow-hover transition-all duration-300">
               <CardHeader>
-                <CardTitle>Interpretação dos Resultados</CardTitle>
+                <CardTitle className="text-xl">Interpretação dos Resultados</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-muted-foreground">
                 <p>
@@ -242,24 +243,25 @@ const ROICalculatorPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-12">
-          <Card className="border-border bg-card/50">
-            <CardHeader>
-              <CardTitle className="text-center text-2xl">
+        <div className="mt-16">
+          <Card className="border-border bg-gradient-to-br from-primary/5 via-card to-secondary/5 overflow-hidden relative">
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80')] bg-cover bg-center opacity-5" />
+            <CardHeader className="text-center relative z-10">
+              <CardTitle className="text-3xl xl:text-4xl mb-4">
                 Pronto para Iniciar seu Projeto?
               </CardTitle>
-              <CardDescription className="text-center text-base">
+              <CardDescription className="text-lg">
                 Entre em contato conosco para uma análise detalhada e personalizada
               </CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="relative z-10">
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="tel:51990104506">
-                  <Button size="lg" className="w-full sm:w-auto">
+                  <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 glow-effect">
                     Ligar Agora
                   </Button>
                 </a>
-                <Button size="lg" variant="outline" className="w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 border-primary/30 hover:bg-primary/10">
                   51 990104506
                 </Button>
               </div>
