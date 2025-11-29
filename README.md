@@ -1,92 +1,199 @@
-# Welcome to Your Miaoda Project
+# 28WebGestor
 
-## Project Info
+<div align="center">
+  <img src="public/logo.png" alt="28WebGestor Logo" width="128" height="128">
+  
+  ### Plataforma Profissional de Desenvolvimento Web e Integração de IA
+  
+  Soluções tecnológicas escaláveis para empresas B2B
+  
+  [![React](https://img.shields.io/badge/React-18.3-blue.svg)](https://reactjs.org/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue.svg)](https://www.typescriptlang.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8.svg)](https://tailwindcss.com/)
+  [![Vite](https://img.shields.io/badge/Vite-6.0-646cff.svg)](https://vitejs.dev/)
+</div>
 
-## Project Directory
+---
+
+## 📋 Sobre o Projeto
+
+28WebGestor é uma plataforma profissional de serviços focada em soluções de desenvolvimento web e integração de agentes de IA. Apresentamos competências principais em desenvolvimento full-stack, produtos SaaS, automação com IA e tecnologia de streaming, oferecendo soluções tecnológicas escaláveis para clientes B2B.
+
+### 🎯 Principais Funcionalidades
+
+- **Página Inicial Interativa**: Hero section com menus laterais fixos e transparentes
+- **Sistema de Gestão**: Apresentação de 9 módulos de gestão empresarial
+- **Portfólio de Projetos**: Showcase dos principais projetos desenvolvidos
+- **Calculadora de ROI**: Ferramenta interativa para cálculo de retorno sobre investimento
+- **Seção de Insights**: Área preparada para integração com backend de blog
+- **Design Responsivo**: Otimizado para desktop e mobile
+
+## 🚀 Stack Tecnológico
+
+### Frontend
+- **React 18.3** - Biblioteca JavaScript para interfaces
+- **TypeScript 5.6** - Superset tipado do JavaScript
+- **Vite 6.0** - Build tool e dev server ultrarrápido
+- **Tailwind CSS 3.4** - Framework CSS utility-first
+- **shadcn/ui** - Componentes React reutilizáveis e acessíveis
+
+### Bibliotecas Principais
+- **React Router DOM** - Roteamento de páginas
+- **Lucide React** - Ícones modernos e consistentes
+- **Recharts** - Gráficos e visualizações de dados
+
+### Ferramentas de Desenvolvimento
+- **ESLint** - Linting e qualidade de código
+- **PostCSS** - Processamento de CSS
+- **Autoprefixer** - Compatibilidade cross-browser
+
+## 🎨 Design System
+
+### Esquema de Cores
+- **Tema Dark**: Fundo escuro (#0a0a0a a #1a1a1a)
+- **Cores de Destaque**: 
+  - Ciano vibrante (#00d9ff)
+  - Roxo (#a855f7)
+  - Verde (#10b981)
+  - Laranja (#ff6b35) - Cor principal dos botões
+- **Cores Auxiliares**: Cinza neutro (#6b7280) para textos secundários
+
+### Características Visuais
+- Bordas arredondadas (8-12px)
+- Efeitos de brilho suave em cards e botões
+- Ícones lineares minimalistas
+- Animações e transições sutis
+
+## 📦 Instalação e Execução
+
+### Pré-requisitos
+- Node.js 18+ 
+- pnpm (recomendado) ou npm
+
+### Instalação
+
+```bash
+# Clone o repositório
+git clone https://github.com/OARANHA/28webgestor.git
+
+# Entre no diretório
+cd 28webgestor
+
+# Instale as dependências
+pnpm install
+# ou
+npm install
+```
+
+### Executar em Desenvolvimento
+
+```bash
+# Inicie o servidor de desenvolvimento
+pnpm dev
+# ou
+npm run dev
+```
+
+O site estará disponível em `http://localhost:5173`
+
+### Build para Produção
+
+```bash
+# Gere a build otimizada
+pnpm build
+# ou
+npm run build
+
+# Visualize a build localmente
+pnpm preview
+# ou
+npm run preview
+```
+
+### Linting
+
+```bash
+# Execute o linter
+pnpm lint
+# ou
+npm run lint
+```
+
+## 📁 Estrutura do Projeto
 
 ```
-├── README.md # Documentation
-├── components.json # Component library configuration
-├── eslint.config.js # ESLint configuration
-├── index.html # Entry file
-├── package.json # Package management
-├── postcss.config.js # PostCSS configuration
-├── public # Static resources directory
-│   ├── favicon.png # Icon
-│   └── images # Image resources
-├── src # Source code directory
-│   ├── App.tsx # Entry file
-│   ├── components # Components directory
-│   ├── context # Context directory
-│   ├── db # Database configuration directory
-│   ├── hooks # Common hooks directory
-│   ├── index.css # Global styles
-│   ├── layout # Layout directory
-│   ├── lib # Utility library directory
-│   ├── main.tsx # Entry file
-│   ├── routes.tsx # Routing configuration
-│   ├── pages # Pages directory
-│   ├── services # Database interaction directory
-│   ├── types # Type definitions directory
-├── tsconfig.app.json # TypeScript frontend configuration file
-├── tsconfig.json # TypeScript configuration file
-├── tsconfig.node.json # TypeScript Node.js configuration file
-└── vite.config.ts # Vite configuration file
+28webgestor/
+├── public/              # Arquivos estáticos
+│   └── logo.png        # Logo da empresa
+├── src/
+│   ├── components/     # Componentes React
+│   │   ├── common/    # Componentes compartilhados
+│   │   │   ├── Header.tsx
+│   │   │   └── Footer.tsx
+│   │   ├── ui/        # Componentes shadcn/ui
+│   │   └── HeroSection.tsx
+│   ├── pages/         # Páginas da aplicação
+│   │   ├── HomePage.tsx
+│   │   ├── ProjectsPage.tsx
+│   │   ├── BlogPage.tsx
+│   │   └── ROICalculatorPage.tsx
+│   ├── lib/           # Utilitários
+│   │   └── utils.ts
+│   ├── App.tsx        # Componente principal
+│   ├── routes.tsx     # Configuração de rotas
+│   ├── index.css      # Estilos globais e design tokens
+│   └── main.tsx       # Entry point
+├── index.html
+├── package.json
+├── tsconfig.json
+├── tailwind.config.js
+└── vite.config.ts
 ```
 
-## Tech Stack
+## 🌟 Principais Projetos
 
-Vite, TypeScript, React, Supabase
+### 28webGestor
+Plataforma SaaS de gestão multi-cliente com módulos integrados para controle empresarial completo.
 
-## Development Guidelines
+### prorevesttintas.com.br
+E-commerce completo com chatbot de IA integrado para atendimento automatizado.
 
-### How to edit code locally?
+### 28web Studio
+Solução profissional de streaming com tecnologia NDI para transmissões ao vivo.
 
-You can choose [VSCode](https://code.visualstudio.com/Download) or any IDE you prefer. The only requirement is to have Node.js and npm installed.
+## 📞 Contato
 
-### Environment Requirements
+**Localização**: Alvorada/RS, Brasil
 
-```
-# Node.js ≥ 20
-# npm ≥ 10
-Example:
-# node -v   # v20.18.3
-# npm -v    # 10.8.2
-```
+**Telefone**: 51 990104506
 
-### Installing Node.js on Windows
+**Responsáveis**:
+- Alessandro Aranha
+- Paulo Gambim
 
-```
-# Step 1: Visit the Node.js official website: https://nodejs.org/, click download. The website will automatically suggest a suitable version (32-bit or 64-bit) for your system.
-# Step 2: Run the installer: Double-click the downloaded installer to run it.
-# Step 3: Complete the installation: Follow the installation wizard to complete the process.
-# Step 4: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+## 🔧 Integrações de IA
 
-### Installing Node.js on macOS
+Experiência com as principais plataformas de IA:
+- Claude (Anthropic)
+- Gemini (Google)
+- GLM-4.6
+- Z.AI
 
-```
-# Step 1: Using Homebrew (Recommended method): Open Terminal. Type the command `brew install node` and press Enter. If Homebrew is not installed, you need to install it first by running the following command in Terminal:
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-Alternatively, use the official installer: Visit the Node.js official website. Download the macOS .pkg installer. Open the downloaded .pkg file and follow the prompts to complete the installation.
-# Step 2: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
-```
+## 💼 Serviços
 
-### After installation, follow these steps:
+- ✅ Desenvolvimento Web Full-Stack
+- ✅ Integração de Agentes de IA
+- ✅ Soluções SaaS Personalizadas
+- ✅ Tecnologia de Streaming
+- ✅ E-commerce com IA
+- ✅ Automação de Processos
 
-```
-# Step 1: Download the code package
-# Step 2: Extract the code package
-# Step 3: Open the code package with your IDE and navigate into the code directory
-# Step 4: In the IDE terminal, run the command to install dependencies: npm i
-# Step 5: In the IDE terminal, run the command to start the development server: npm run dev -- --host 127.0.0.1
-# Step 6: if step 5 failed, try this command to start the development server: npx vite --host 127.0.0.1
-```
+## 📄 Licença
 
-### How to develop backend services?
+Este projeto é propriedade de 28WebGestor. Todos os direitos reservados.
 
-Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
+---
 
-## Learn More
-
-You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
+<div align="center">
+  Desenvolvido com ❤️ por 28WebGestor
+</div>
